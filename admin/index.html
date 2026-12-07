@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>CMS BLOK lite</title>
+  <link rel="stylesheet" href="./stil.css" />
+</head>
+<body>
+  <div id="bildirimler" aria-live="polite"></div>
+
+  <main id="giris" class="kapi" hidden>
+    <div class="kart">
+      <img class="logo" alt="" width="88" height="88" hidden />
+      <p class="site-adi marka-adi"></p>
+      <h1 data-t="girisBaslik">Yönetim paneli</h1>
+      <form>
+        <label for="eposta" data-t="epostaAdresin">E-posta adresin</label>
+        <input id="eposta" type="email" autocomplete="email" inputmode="email" required placeholder="ad@ornek.com" />
+        <p id="giris-hata" class="hata" role="alert"></p>
+        <button type="submit" class="d ana buyuk" data-t="girisGonder">Giriş bağlantısı gönder</button>
+        <p class="not" data-t="sifreYok"></p>
+      </form>
+      <div id="giris-gonderildi" class="gonderildi" hidden>
+        <p class="buyuk-ikon" aria-hidden="true">✉</p>
+        <p><b data-t="epostaKontrol"></b></p>
+        <p><span id="gonderilen-adres"></span> <span data-t="gonderildi"></span></p>
+        <p class="not" data-t="spam"></p>
+        <button id="yeniden" type="button" class="d" data-t="yenidenGonder"></button>
+      </div>
+    </div>
+  </main>
+
+  <main id="kurulum" class="kapi" hidden>
+    <div class="kart">
+      <h1 data-t="kurulumBekleniyor">Kurulum bekleniyor</h1>
+      <p id="kurulum-metni" class="not" data-t="kurulumMetni"></p>
+    </div>
+  </main>
+
+  <main id="yukleniyor" class="kapi"><p class="yukleniyor">…</p></main>
+
+  <div id="uygulama" hidden>
+    <header class="ust">
+      <a class="marka" href="../" target="_blank" rel="noopener"><img class="logo" alt="" width="30" height="30" hidden /><b class="site-adi"></b><span data-t="yonetim"></span></a>
+      <label class="sayfa-sec"><span data-t="sayfa"></span> <select id="sayfa-sec"></select></label>
+      <div class="grup">
+        <button id="mod" type="button" class="d aktif" data-t="sec" data-t-title="secIpucu"></button>
+        <button type="button" class="d aktif" data-cihaz="masaustu" data-t-title="masaustu">▭</button>
+        <button type="button" class="d" data-cihaz="mobil" data-t-title="mobil">▯</button>
+        <button id="yenile" type="button" class="d" data-t-title="yenile">↻</button>
+        <button id="siteyi-ac" type="button" class="d" data-t="siteyiAc" data-t-title="canlidaAc"></button>
+      </div>
+      <span id="yayin-durumu" class="yayin-durumu" hidden></span>
+      <div class="grup sag">
+        <button id="bekleyen" type="button" class="d hafif"></button>
+        <button id="yayinla" type="button" class="d ana" data-t="yayinla" disabled></button>
+        <span id="kim" class="kim" data-t-title="girisYapan"></span>
+        <button id="cikis" type="button" class="d hafif" data-t="cikis"></button>
+      </div>
+    </header>
+    <div class="govde">
+      <div id="cerceve" class="cerceve" data-cihaz="masaustu">
+        <iframe id="onizleme" title="Preview"></iframe>
+      </div>
+      <aside class="yan">
+        <nav id="sekmeler" class="sekmeler" aria-label="Panels"></nav>
+        <div id="panel" class="panel"></div>
+      </aside>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

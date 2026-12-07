@@ -1,0 +1,49 @@
+{
+  "ad": "My Site",
+  "dil": "en",
+  "site": "https://example.com",
+  "sunucu": "",
+  "depo": { "sahip": "github-user", "ad": "my-site", "dal": "main" },
+  "icerikKlasoru": "public/content/",
+  "haric": ["catalog"],
+  "statikKlasor": "public",
+  "gorselKlasorleri": ["img", "uploads"],
+  "yukleme": { "klasor": "uploads", "enUzun": 1600, "kalite": 0.82 },
+  "sayfalar": [
+    { "yol": "/", "ad": "Home" },
+    { "yol": "/#/articles", "ad": "Articles" }
+  ],
+  "paneller": [
+    {
+      "ad": "articles", "baslik": "Articles", "aciklama": "Add, reorder and edit articles.",
+      "dosya": "articles", "tur": "liste", "ogeBasligi": "title", "sayfa": "/#/articles",
+      "alanlar": [
+        { "ad": "title", "etiket": "Title", "tur": "text" },
+        { "ad": "slug", "etiket": "URL slug", "tur": "slug", "kaynak": "title" },
+        { "ad": "category", "etiket": "Category", "tur": "text" },
+        { "ad": "date", "etiket": "Date", "tur": "date" },
+        { "ad": "readTime", "etiket": "Read time", "tur": "text" },
+        { "ad": "summary", "etiket": "Summary", "tur": "textarea", "sayac": [70, 160] },
+        { "ad": "sections", "etiket": "Sections", "tur": "list", "ogeBasligi": "heading", "alanlar": [
+          { "ad": "heading", "etiket": "Heading", "tur": "text" },
+          { "ad": "paragraphs", "etiket": "Paragraphs", "tur": "strings" }
+        ] }
+      ]
+    },
+    {
+      "ad": "site", "baslik": "Site", "aciklama": "Name, intro, bio and contact.",
+      "dosya": "site", "tur": "form",
+      "alanlar": [
+        { "ad": "name", "etiket": "Name", "tur": "text" },
+        { "ad": "tagline", "etiket": "Tagline", "tur": "text", "sayac": [30, 120] },
+        { "ad": "intro", "etiket": "Intro", "tur": "textarea" },
+        { "ad": "sections", "etiket": "Bio sections", "tur": "list", "ogeBasligi": "heading", "alanlar": [
+          { "ad": "heading", "etiket": "Heading", "tur": "text" },
+          { "ad": "paragraphs", "etiket": "Paragraphs", "tur": "strings" }
+        ] },
+        { "ad": "contactEmail", "etiket": "Contact email", "tur": "text" },
+        { "ad": "location", "etiket": "Location", "tur": "text" }
+      ]
+    }
+  ]
+}

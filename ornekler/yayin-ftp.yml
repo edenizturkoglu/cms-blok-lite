@@ -1,0 +1,36 @@
+# Paylaşımlı hosting (Hostinger, cPanel vb.) için: sitenin deposuna .github/workflows/yayin.yml olarak koy.
+# main'e her commit'te (panelin "Yayınla"sı dahil) siteyi derler ve dist/ klasörünü FTP ile sunucuya gönderir.
+#
+# Depo → Settings → Secrets and variables → Actions → New repository secret:
+#   FTP_SUNUCU    : ftp sunucu adı (hosting panelinde "FTP hesapları" bölümünde yazar)
+#   FTP_KULLANICI : ftp kullanıcı adı
+#   FTP_SIFRE     : ftp şifresi
+# Sunucudaki hedef klasör çoğu hostingde public_html/ olur; farklıysa aşağıda server-dir'i değiştir.
+# İlk yayında hedef klasördeki eski dosyalar silinmez; yalnızca değişen dosyalar gönderilir.
+name: Yayın (FTP)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: ftp-yayin
+  cancel-in-progress: false
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SUNUCU }}
+          username: ${{ secrets.FTP_KULLANICI }}
+          password: ${{ secrets.FTP_SIFRE }}
+          protocol: ftps
+          local-dir: ./dist/
+          server-dir: ./public_html/

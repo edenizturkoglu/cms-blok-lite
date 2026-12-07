@@ -1,0 +1,24 @@
+[
+  {
+    "slug": "ilk-yazi",
+    "baslik": "İlk yazı",
+    "kategori": "Notlar",
+    "tarih": "2026-12-01",
+    "okuma": "3 dk",
+    "ozet": "Panelden eklenen, sıralanan ve silinen bir liste örneği.",
+    "bolumler": [
+      { "baslik": "Giriş", "paragraflar": ["Bu yazı Yazılar panelinden düzenlenir.", "Paragraf eklemek için + Satır ekle düğmesini kullan."] }
+    ]
+  },
+  {
+    "slug": "ikinci-yazi",
+    "baslik": "İkinci yazı",
+    "kategori": "Teknik",
+    "tarih": "2026-12-05",
+    "okuma": "5 dk",
+    "ozet": "Hash rotalı tek sayfa uygulamalarında önizleme.",
+    "bolumler": [
+      { "baslik": "", "paragraflar": ["Panel, sayfa değişince yeni çizilen öğeleri de yakalar."] }
+    ]
+  }
+]

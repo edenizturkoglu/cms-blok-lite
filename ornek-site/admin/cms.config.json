@@ -1,0 +1,51 @@
+{
+  "ad": "Örnek Stüdyo",
+  "dil": "tr",
+  "site": "https://ornek.com",
+  "sunucu": "yerel",
+  "depo": { "sahip": "kullanici", "ad": "ornek-site", "dal": "main" },
+  "icerikKlasoru": "content/",
+  "haric": ["katalog"],
+  "statikKlasor": "",
+  "gorselKlasorleri": ["img", "uploads"],
+  "yukleme": { "klasor": "uploads", "enUzun": 1600, "kalite": 0.82 },
+  "sayfalar": [
+    { "yol": "/", "ad": "Ana sayfa" },
+    { "yol": "/#/yazilar", "ad": "Yazılar" }
+  ],
+  "paneller": [
+    {
+      "ad": "yazilar", "baslik": "Yazılar", "aciklama": "Yazı ekle, sırala, düzenle.",
+      "dosya": "yazilar", "tur": "liste", "ogeBasligi": "baslik", "sayfa": "/#/yazilar",
+      "alanlar": [
+        { "ad": "baslik", "etiket": "Başlık", "tur": "text" },
+        { "ad": "slug", "etiket": "Adres", "tur": "slug", "kaynak": "baslik" },
+        { "ad": "kategori", "etiket": "Kategori", "tur": "select", "secenekler": ["Notlar", "Teknik", "Etkinlik"] },
+        { "ad": "tarih", "etiket": "Tarih", "tur": "date" },
+        { "ad": "okuma", "etiket": "Okuma süresi", "tur": "text" },
+        { "ad": "ozet", "etiket": "Özet", "tur": "textarea", "sayac": [70, 160] },
+        { "ad": "bolumler", "etiket": "Bölümler", "tur": "list", "ogeBasligi": "baslik", "alanlar": [
+          { "ad": "baslik", "etiket": "Ara başlık", "tur": "text" },
+          { "ad": "paragraflar", "etiket": "Paragraflar", "tur": "strings" }
+        ] }
+      ]
+    },
+    {
+      "ad": "site", "baslik": "Site", "aciklama": "Genel bilgiler ve iletişim.",
+      "dosya": "site", "tur": "form",
+      "alanlar": [
+        { "ad": "ad", "etiket": "Site adı", "tur": "text" },
+        { "ad": "giris", "etiket": "Giriş metni", "tur": "textarea" },
+        { "ad": "kapak", "etiket": "Kapak görseli", "tur": "image" },
+        { "ad": "baglantilar", "etiket": "Bağlantılar", "tur": "list", "ogeBasligi": "metin", "alanlar": [
+          { "ad": "metin", "etiket": "Yazı", "tur": "text" },
+          { "ad": "link", "etiket": "Adres", "tur": "url" }
+        ] },
+        { "ad": "iletisim", "etiket": "İletişim", "tur": "object", "alanlar": [
+          { "ad": "eposta", "etiket": "E-posta", "tur": "text" },
+          { "ad": "konum", "etiket": "Konum", "tur": "text" }
+        ] }
+      ]
+    }
+  ]
+}

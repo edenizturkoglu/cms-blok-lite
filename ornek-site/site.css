@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.6 system-ui, sans-serif; color: #1c1f26; background: #f7f5f0; }
+a { color: #2457c5; }
+.ust, .alt, main { max-width: 1040px; margin: 0 auto; padding: 18px 22px; }
+.ust { display: flex; justify-content: space-between; align-items: center; }
+.ust nav { display: flex; gap: 18px; }
+.logo { font-weight: 800; font-size: 20px; text-decoration: none; color: inherit; }
+.kapak { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; padding: 30px 0; }
+.kapak h1 { font-size: 44px; line-height: 1.1; margin: 0 0 12px; }
+.kapak img { width: 100%; border-radius: 16px; aspect-ratio: 12 / 7; object-fit: cover; }
+.giris { font-size: 19px; color: #4a5060; }
+.dugme { display: inline-block; background: #1c1f26; color: #fff; padding: 12px 20px; border-radius: 999px; text-decoration: none; font-weight: 700; }
+.blok { padding: 18px 0; }
+.kartlar { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.kart { display: block; background: #fff; border: 1px solid #e3dfd6; border-radius: 14px; padding: 16px; text-decoration: none; color: inherit; }
+.kart h2 { margin: 6px 0; font-size: 21px; }
+.kart small { color: #6b7080; }
+.yazi { max-width: 720px; }
+.katalog { color: #6b7080; }
+.alt { border-top: 1px solid #e3dfd6; color: #6b7080; }
+.alt div { display: flex; gap: 14px; }
+@media (max-width: 760px) { .kapak { grid-template-columns: 1fr; } .kapak h1 { font-size: 34px; } }

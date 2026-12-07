@@ -1,0 +1,19 @@
+{
+  "ad": "Örnek Stüdyo",
+  "sloganHtml": "Statik site, <em>şifresiz</em> panel.",
+  "giris": "Bu sayfa CMS BLOK lite'ın deneme sitesidir. Yazılara, görsellere ve listelere tıklayıp düzenleyebilirsin.",
+  "kapak": { "src": "/img/kapak.svg", "alt": "Soyut renkli şekiller" },
+  "dugme": { "metin": "Yazıları oku", "link": "#/yazilar" },
+  "hakkinda": {
+    "baslik": "Hakkında",
+    "paragraflar": [
+      "İçerik, deponun içindeki JSON dosyalarında durur. Panel bu dosyaları düzenler ve tek commit'le kaydeder.",
+      "Site her yayında yeniden derlenir ya da JSON'u çalışma anında okur."
+    ]
+  },
+  "baglantilar": [
+    { "metin": "Instagram", "link": "https://instagram.com/" },
+    { "metin": "YouTube", "link": "https://youtube.com/" }
+  ],
+  "iletisim": { "eposta": "merhaba@ornek.com", "konum": "İstanbul" }
+}

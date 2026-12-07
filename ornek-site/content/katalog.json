@@ -1,0 +1,9 @@
+{
+  "not": "Bu dosya her gün bir betikle yeniden üretilir; panelde kilitlidir (cms.config.json → haric).",
+  "uretildi": "2026-12-07T08:00:00Z",
+  "ogeler": [
+    { "baslik": "Otomatik kayıt 1" },
+    { "baslik": "Otomatik kayıt 2" },
+    { "baslik": "Otomatik kayıt 3" }
+  ]
+}
